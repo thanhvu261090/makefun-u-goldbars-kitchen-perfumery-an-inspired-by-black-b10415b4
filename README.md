@@ -8,6 +8,12 @@ A short, original DIY perfume recipe inspired by publicly known Black Opium
 notes — black coffee, vanilla, jasmine, orange blossom, pear, pink pepper,
 patchouli and cedar. This is not the proprietary formula.
 
+## Finisher note
+
+The balance is coffee kept dark and bitter against vanilla, so it
+reads as deep gourmand night perfume, not cafe syrup. Jasmine glows
+over cedar and patchouli; pear and pink pepper sparkle first.
+
 ## Run
 
 ```bash

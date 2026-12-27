@@ -2,6 +2,10 @@
 """Kitchen Perfumery: an original inspired-by Black Opium recipe (stdlib only).
 
 Writes entry.txt to MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+
+Finisher note: the balance is coffee kept dark and bitter against
+vanilla, with jasmine glowing over cedar and patchouli; pear and
+pink pepper sparkle first. Stdlib only, deterministic.
 """
 import os
 
